@@ -1,0 +1,18 @@
+# Environments
+.venv/
+venv/
+
+# API Keys and Secrets
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Generated Data
+scraped_data.xlsx
+*.xlsx
+*.csv
